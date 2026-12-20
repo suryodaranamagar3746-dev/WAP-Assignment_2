@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Top banner & smooth-scroll anchor target -->
+<header id ="top">
+    <h1>Suryoda Rana Magar</h1>
+    <p>Computer Engineering student who loves building interactive web applications. </p>
+    <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+</header>
+<main>
+    <section id="about">
+        <h2>About Me</h2>
+        <!-- Styled via .profile-photo in style.css -->
+        <img src="images/Profile.png" alt="Profile Photo"  class="profile-photo" width="150">
+        <p>I am a third-year computer engineering student. I enjoy solving puzzles,riddles and problems with code and I am learning about web development in this semester.In my free time, I like to make art and exercise.</p>
+        <p>Visit
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN Web Docs</a>
+        my favourite place to learn HTML </p>
+    </section>
+    <section id="education">
+        <h2>Education</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Level</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B.E. Computer(In Progress)</td>
+                    <td>Advance College Of Engineering And Management</td>
+                    <td>2024-Present</td>
+                </tr>
+                <tr>
+                    <td>+2 Computer Science</td>
+                    <td>Little Flower College</td>
+                    <td>2021-2023</td>
+                </tr>
+                <tr>
+                    <td>SEE</td>
+                    <td>Little Flower School</td>
+                    <td>2021</td>
+                </tr>
+                <tr>
+                    <td>BLE</td>
+                    <td>Little Flower School</td>
+                    <td>2019</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section id="interests">
+        <h2>Interests and Goals</h2>
+        <!-- CSS grid wrapper for side-by-side lists -->
+        <div class="lists-grid">
+            <!-- Card container for hobbies -->
+        <div class="list-box">
+        <h3>My hobbies</h3>
+        <ul>
+            <li>Making Art and Sketches</li>
+            <li>Listening to Music</li>
+            <li>Playing the Guitar</li>
+            <li>Reading Manhwa, Manga and Manhua</li>
+        </ul>
+        </div>
+        <!-- Card container for semester goals -->
+        <div class="list-box">
+        <h3>My goal this semester</h3>
+        <ol>
+            <li>Build My own Portfolio Website</li>
+            <li>Learn HTML,Database,Python and JavaScript</li>
+            <li>Finish all the Projects assigned in time</li>
+        </ol>
+        </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <!-- Form layout and field spacing handled in style.css -->
+        <form action="#" method="post">
+            <label for="full_name">Full Name:</label>
+            <input type="text" id="full_name" name="full_name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" maxlength="10" pattern="[0-9]{10}" required>
+            <fieldset>
+                <legend>Gender</legend>
+                <label for ="gender_male">
+                    <input type="radio" id="gender_male" name="gender" value="male" required>
+                    Male
+                </label>
+                <label for ="gender_female">
+                    <input type="radio" id="gender_female" name="gender" value="female" required>
+                    Female
+                </label>
+                <label for ="gender_other">
+                    <input type="radio" id="gender_other" name="gender" value="other" required>
+                    Others
+                </label>
+            </fieldset>
+        <label for ="Program">Program:
+                <select name="program" id="Program" required>
+                    <option value="" >--Select--</option>
+                    <option value="BCT">BCT</option>
+                    <option value="BCE">BCE</option>
+                    <option value="BEI">BEI</option>
+                </select>
+                </label>
+            <fieldset >
+                <legend>Interests</legend>
+                <label for ="interest_web">
+                    <input type="checkbox" id="interest_web" name="Interests" value="Web_dev" >
+                    Web Development
+                </label>
+                <label for ="interest_ai">
+                    <input type="checkbox" id="interest_ai" name="Interests" value="AI" >
+                    AI
+                </label>
+                <label for ="interest_network">
+                    <input type="checkbox" id="interest_network" name="Interests" value="Network" >
+                    Networks
+                </label>
+            </fieldset>
+            <label for ="message" >Message:</label>
+              <p>  <textarea id ="message" name="message" rows="5" cols="60"></textarea></p>
+            <button type="submit">Send</button>
+
+        </form>
+    </section>
+</main>
+<footer>
+    <p>&copy;2026 Suryoda Rana Magar  |
+        <a href="#top">Back to top</a>
+    </p>
+</footer>
+    
+</body>
+</html>
